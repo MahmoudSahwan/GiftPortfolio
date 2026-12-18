@@ -1,0 +1,9 @@
+{
+  "frameCount": 76,
+  "width": 496,
+  "height": 864,
+  "aspect": "portrait",
+  "pattern": "/hero-frames/frame_{index}.webp",
+  "pad": 4,
+  "source": "02178097106244900000000000000000000ffffc0a86f2734e403.mp4"
+}

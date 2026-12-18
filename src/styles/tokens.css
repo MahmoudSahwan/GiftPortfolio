@@ -1,0 +1,87 @@
+@font-face {
+  font-family: "Josefin Sans";
+  src: url("/fonts/josefin.ttf") format("truetype");
+  font-weight: 100 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Noto Kufi Arabic";
+  src: url("/fonts/NotoKufiArabic.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "IBM Plex Sans Arabic";
+  src: url("/fonts/IBMPlexSansArabic-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "IBM Plex Sans Arabic";
+  src: url("/fonts/IBMPlexSansArabic-Medium.ttf") format("truetype");
+  font-weight: 500 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root,
+:root[data-theme="noir-gold"] {
+  --bg-void: #09090d;
+  --bg-surface: #121218;
+  --bg-elevated: #1b1b24;
+  --accent: #c8a55c;
+  --accent-bright: #ead08c;
+  --accent-rgb: 200, 165, 92;
+  --text-primary: #faf6ee;
+  --text-secondary: #c5beb0;
+  --text-muted: #7e786d;
+  --border-subtle: rgba(200, 165, 92, 0.22);
+}
+
+:root[data-theme="cyber-emerald"] {
+  --bg-void: #070c0b;
+  --bg-surface: #0e1715;
+  --bg-elevated: #14221f;
+  --accent: #10b981;
+  --accent-bright: #5eead4;
+  --accent-rgb: 16, 185, 129;
+  --text-primary: #ecfdf5;
+  --text-secondary: #a7c4bb;
+  --text-muted: #6b887f;
+  --border-subtle: rgba(16, 185, 129, 0.24);
+}
+
+:root[data-theme="cobalt-frost"] {
+  --bg-void: #080b12;
+  --bg-surface: #101624;
+  --bg-elevated: #182135;
+  --accent: #60a5fa;
+  --accent-bright: #93c5fd;
+  --accent-rgb: 96, 165, 250;
+  --text-primary: #f0f6ff;
+  --text-secondary: #b3c3dc;
+  --text-muted: #6e7e98;
+  --border-subtle: rgba(96, 165, 250, 0.24);
+}
+
+:root {
+  --font-display: "Josefin Sans", "Noto Kufi Arabic", system-ui, sans-serif;
+  --font-sans: "IBM Plex Sans Arabic", system-ui, -apple-system, sans-serif;
+  --font-mono: ui-monospace, "Cascadia Code", "Fira Code", monospace;
+  --radius-sm: 10px;
+  --radius-md: 18px;
+  --radius-lg: 26px;
+  --nav-height: 76px;
+  --container-max: 1320px;
+}
+
+html[dir="rtl"] {
+  --font-display: "Noto Kufi Arabic", "IBM Plex Sans Arabic", system-ui, sans-serif;
+  --font-sans: "IBM Plex Sans Arabic", "Noto Kufi Arabic", system-ui, sans-serif;
+}
